@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build public/data/literature-catalog.json for the Tuscany edition.
 
-Input: raw/curation/rows.json (curated decisions, 2026-11-20) and
+Input: raw/curation/rows.json (curated decisions, 2026-12-31) and
 raw/esummary_included.json (PubMed esummary for author initials and journal).
 Only rows with decision == "include" enter the catalog.
 """
@@ -31,7 +31,7 @@ for r in rows:
         "source_url": f"https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/"})
 records.sort(key=lambda x: (-x["year"], x["id"]))
 out = {"schema_version": "1.0", "edition": "toscana_amr_atlas",
-       "selection_note": ("Selezione curata e aggiornata il 2026-11-20: studi regionali o locali con collegamento "
+       "selection_note": ("Selezione curata e aggiornata il 2026-12-31: studi regionali o locali con collegamento "
                           "territoriale esplicito alla Toscana (titolo/abstract, o testo integrale open access per i casi "
                           "dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola "
                           "resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una "

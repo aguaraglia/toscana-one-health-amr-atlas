@@ -7,12 +7,12 @@ base delle edizioni Piemonte e Friuli Venezia Giulia.
 
 La letteratura pubblicata con collegamento territoriale esplicito alla Toscana
 è concentrata su Pisa (AOU Pisana-Cisanello e l'Ospedale Didattico Veterinario)
-e su Firenze (Careggi e Meyer). Ne restano 60 inclusi (20 novembre 2026).
+e su Firenze (Careggi e Meyer). Ne restano 61 inclusi (31 dicembre 2026).
 
 Sei strutture nominate, georiferite con Nominatim (© OpenStreetMap
 contributors, ODbL):
 
-- AOU Pisana, Ospedale di Cisanello: 11 studi;
+- AOU Pisana, Ospedale di Cisanello: 12 studi;
 - AOU Meyer: 7 studi;
 - Ospedale Didattico Veterinario di Pisa: 4 studi;
 - AOU Careggi: 3 studi;
@@ -21,9 +21,9 @@ contributors, ODbL):
 
 Per gli studi che citano genericamente l'ospedale universitario di Pisa il
 segnaposto è la sede di Cisanello. Oltre alle strutture, la mappa usa comuni,
-province, aree nominate e il contorno regionale (28 strutture, 9 comuni,
+province, aree nominate e il contorno regionale (29 strutture, 9 comuni,
 4 province, 2 aree nominate, 17 studi regionali). Uno studio che tocca più
-province conta in ciascuna: Pisa 20, Firenze 13, Lucca 5, Livorno 4, Siena 4,
+province conta in ciascuna: Pisa 21, Firenze 13, Lucca 5, Livorno 4, Siena 4,
 Grosseto 3, Prato 2, Pistoia 1, Massa-Carrara 1, Arezzo 0.
 
 L'edizione pubblica anche AR-ISS 2024 (copertura 97,1%, rete regionale,
@@ -32,7 +32,7 @@ CC BY 4.0) e AIFA Open Data 2024, antibatterici J01 (CC BY 4.0).
 Sei layer (AMR umana, veterinaria compresi gli animali d'affezione, alimentare,
 ambientale, fauna selvatica, contorno regionale):
 
-- AMR umana: 8 elementi, 29 studi (5 punti ospedalieri; comuni di Firenze, Prato e Pistoia);
+- AMR umana: 8 elementi, 30 studi (5 punti ospedalieri; comuni di Firenze, Prato e Pistoia);
 - AMR veterinaria: 3 elementi, 6 studi (Ospedale Didattico Veterinario; province di Lucca e di Pisa e Lucca);
 - AMR alimentare: 1 elemento (regione);
 - AMR ambientale: 3 elementi (comuni di Prato, Livorno e Orbetello);
@@ -50,7 +50,7 @@ AOU Senese, IZSLT e il PDF OsMed sono esclusi: vedi
 `metadata/EXCLUDED_SOURCES.md`.
 
 Il conteggio in homepage e in pubblicazioni legge
-`public/data/literature-catalog.json` (60).
+`public/data/literature-catalog.json` (61).
 
 ## Pagine
 
