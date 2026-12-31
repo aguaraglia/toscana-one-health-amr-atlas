@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "edition": "toscana_amr_atlas",
-  "selection_note": "Selezione curata e aggiornata il 2026-11-20: studi regionali o locali con collegamento territoriale esplicito alla Toscana (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
+  "selection_note": "Selezione curata e aggiornata il 2026-12-31: studi regionali o locali con collegamento territoriale esplicito alla Toscana (titolo/abstract, o testo integrale open access per i casi dubbi). L'afferenza degli autori da sola non basta. Esclusi per ora gli studi di sola resistenza antifungina e ai biocidi (decisione di ambito aperta). Non equivale a una revisione sistematica e gli studi locali non sono trasformati in stime regionali.",
   "records": [
     {
       "id": "pubmed_41165940",
@@ -98,6 +98,18 @@
       "pmid": "41973321",
       "doi": "10.1007/s11259-026-11204-5",
       "source_url": "https://pubmed.ncbi.nlm.nih.gov/41973321/"
+    },
+    {
+      "id": "pubmed_43246660",
+      "year": 2026,
+      "title": "SEPSIS-TOF, a techno-decisional algorithm to combat sepsis and AMR.",
+      "authors": "Barnini S et al.",
+      "journal": "Front Cell Infect Microbiol",
+      "scope": "healthcare_amr",
+      "geographic_link": "AOU Pisana, Ospedale di Cisanello (Nuovo Santa Chiara), Pisa (SEPSIS-TOF, batteriemie 2015-2025; MRSA, VRE, CPE). Scala: struttura nominata. Luogo verificato sul testo integrale.",
+      "pmid": "43246660",
+      "doi": "10.3389/fcimb.2026.1978001",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43246660/"
     },
     {
       "id": "pubmed_39908950",

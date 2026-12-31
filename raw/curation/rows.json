@@ -8170,5 +8170,23 @@
   "fulltext_check": "",
   "pmid_verified": "si",
   "doi_verified": "si"
+ },
+ {
+  "pmid": "43246660",
+  "doi": "10.3389/fcimb.2026.1978001",
+  "year": "2026",
+  "first_author": "Barnini",
+  "title": "SEPSIS-TOF, a techno-decisional algorithm to combat sepsis and AMR.",
+  "sector": "healthcare_amr",
+  "scale": "struttura",
+  "place": "AOU Pisana, Ospedale di Cisanello (Nuovo Santa Chiara), Pisa (SEPSIS-TOF, batteriemie 2015-2025; MRSA, VRE, CPE)",
+  "province": "Pisa",
+  "facility": "AOU Pisana, Ospedale di Cisanello (Nuovo Santa Chiara), Pisa",
+  "geo_key": "pt:cisanello",
+  "decision": "include",
+  "reason": "Abstract: tertiary-care university hospital in Italy. Testo: Pisa e Azienda Ospedaliero-Universitaria Pisana. Licenza CC BY 4.0.",
+  "fulltext_check": "Testo integrale PMC letto: 'tertiary-care university hospital in Pisa, Italy'; le didascalie nominano Azienda Ospedaliero-Universitaria Pisana. Cisanello non è nominato: per la convenzione dell'atlante il segnaposto è Cisanello. Licenza CC BY 4.0 (Crossref e PMC). Promosso dopo il testo integrale.",
+  "pmid_verified": "si",
+  "doi_verified": "si (Crossref 1.00)"
  }
 ]
